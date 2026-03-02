@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Simple hourglass/timer icon -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M44,30 L64,30 L64,34 L58,44 L64,54 L64,78 L44,78 L44,54 L50,44 L44,34 Z" />
+    <path
+        android:fillColor="#333333"
+        android:pathData="M48,38 L60,38 L56,46 L52,46 Z" />
+    <path
+        android:fillColor="#333333"
+        android:pathData="M48,70 L60,70 L60,74 L48,74 Z" />
+</vector>
